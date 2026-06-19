@@ -1,0 +1,10 @@
+.tab-content {
+  display: block;
+}
+.hidden {
+  display: none !important;
+}
+.tab-btn.active {
+  background-color: #2563eb !important;
+  color: white;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="bg-gray-100 dark:bg-gray-900">
+  <div class="max-w-7xl mx-auto p-6">
+    <h1 class="text-4xl font-bold mb-8 text-center">Admin Dashboard</h1>
+
+    <div class="flex gap-4 mb-8 justify-center">
+      <button onclick="showTab('projects')" class="tab-btn active px-8 py-3 bg-white dark:bg-gray-800 rounded-xl">প্রজেক্টস</button>
+      <button onclick="showTab('blogs')" class="tab-btn px-8 py-3 bg-white dark:bg-gray-800 rounded-xl">ব্লগ</button>
+    </div>
+
+    <!-- Projects Tab -->
+    <div id="projects-tab" class="tab-content">
+      <form id="project-form" class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow mb-10">
+        <input type="text" id="p-title" placeholder="প্রজেক্ট টাইটেল" class="w-full p-4 border mb-4 rounded-xl" required>
+        <textarea id="p-desc" placeholder="বিবরণ" class="w-full p-4 border mb-4 rounded-xl" rows="3"></textarea>
+        <input type="text" id="p-image" placeholder="ইমেজ URL" class="w-full p-4 border mb-4 rounded-xl">
+        <button type="submit" class="bg-green-600 text-white px-10 py-4 rounded-xl">প্রজেক্ট যোগ করুন</button>
+      </form>
+      <div id="projects-list" class="grid md:grid-cols-2 gap-6"></div>
+    </div>
+
+    <!-- Blogs Tab -->
+    <div id="blogs-tab" class="tab-content hidden">
+      <form id="blog-form" class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow mb-10">
+        <input type="text" id="b-title" placeholder="ব্লগ টাইটেল" class="w-full p-4 border mb-4 rounded-xl" required>
+        <textarea id="b-content" placeholder="ব্লগ কনটেন্ট" class="w-full p-4 border mb-4 rounded-xl" rows="5"></textarea>
+        <button type="submit" class="bg-green-600 text-white px-10 py-4 rounded-xl">ব্লগ যোগ করুন</button>
+      </form>
+      <div id="blogs-list" class="grid md:grid-cols-2 gap-6"></div>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
